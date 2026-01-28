@@ -1,0 +1,23 @@
+skills/firecrawl-cli/SKILL.md
+  bea08d876843dd9f 98-99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.0.37",
+  "base_commit_sha": "b102ca8299c2850c801db697a5054efa127b0486",
+  "prompts": {
+    "bea08d876843dd9f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b084da41-d851-47b6-85a9-ba2b6bc3bf16",
+        "model": "claude-opus-4-5-20251101"
+      },
+      "human_author": "Jimmy Stridh <jimmystridh@users.noreply.github.com>",
+      "messages": [],
+      "total_additions": 13,
+      "total_deletions": 11,
+      "accepted_lines": 2,
+      "overriden_lines": 0
+    }
+  }
+}
